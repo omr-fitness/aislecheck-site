@@ -1,0 +1,19 @@
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;
+  background:#EAF4FE;color:#0B2545;
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.5}
+main{width:100%;max-width:440px;text-align:center}
+.mark{width:114px;height:120px}
+.word{display:block;margin:10px auto 26px;width:230px;height:auto}
+.card{background:#fff;border:1px solid #CDE1F7;border-radius:22px;padding:26px 22px;text-align:left}
+h1{font-size:24px;line-height:1.25;margin:0 0 8px}
+p{font-size:17px;margin:0 0 12px;color:#4A5F7A}
+p:last-child{margin-bottom:0}
+.ok{display:inline-block;font-weight:700;font-size:14px;letter-spacing:.04em;color:#0B6B3A;background:#E3F6EA;
+  border-radius:999px;padding:5px 12px;margin-bottom:12px}
+.warn{color:#8A5A00;background:#FFF3D6}
+.foot{font-size:14px;color:#4A5F7A;margin-top:22px;text-align:center}
+a{color:#1565D8;font-weight:600}
+a:focus-visible{outline:3px solid #6FB6FF;outline-offset:2px;border-radius:4px}
+[hidden]{display:none}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="212 190 600 632" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="1024"><stop offset="0" stop-color="#4AA3FF"/><stop offset="1" stop-color="#125CD6"/></linearGradient></defs>
+<polyline points="300,740 512,272 724,740" stroke="url(#g)" stroke-width="118"/>
+<polyline points="420,590 492,662 640,500" stroke="#EAF4FE" stroke-width="78"/>
+<polyline points="420,590 492,662 640,500" stroke="#0B2545" stroke-width="64"/>
+</svg>
