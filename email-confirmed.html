@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Email confirmed · AisleCheck</title>
+<link rel="icon" href="/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body class="center">
+<main>
+  <img class="mark" src="/mark.svg" alt="" width="114" height="120">
+  <img class="word" src="/wordmark.png" alt="AisleCheck" width="230" height="37">
+
+  <div class="card" id="ok">
+    <span class="ok">CONFIRMED</span>
+    <h1>Your email is confirmed</h1>
+    <p>Go back to the AisleCheck app and sign in with your email and password.</p>
+    <p>You can close this page.</p>
+  </div>
+
+  <div class="card" id="bad" hidden>
+    <span class="ok warn">LINK NOT USED</span>
+    <h1>This link has expired or was already used</h1>
+    <p>Open the AisleCheck app and try to sign in. If your email is already confirmed, it will let you in.</p>
+    <p>If it does not, tap Create account again to get a new link.</p>
+  </div>
+
+  <p class="foot"><a href="/">aislecheck.co.uk</a> · <a href="/privacy">Privacy</a></p>
+</main>
+<script>
+(function () {
+  var h = location.hash + location.search;
+  if (/error=|error_code=/.test(h)) {
+    document.getElementById('ok').hidden = true;
+    document.getElementById('bad').hidden = false;
+    document.title = 'Link expired · AisleCheck';
+  }
+  // Remove the one-time sign-in details from the address bar and history.
+  if (history.replaceState) history.replaceState(null, '', location.pathname);
+})();
+</script>
+</body>
+</html>
