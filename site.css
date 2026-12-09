@@ -128,3 +128,9 @@ body.center main{width:100%;max-width:440px;text-align:center}
 .shots img{display:block;width:220px;height:auto;border-radius:26px;border:6px solid #0B2545;background:#0B2545;box-shadow:0 10px 30px rgba(11,37,69,.15)}
 .shots figcaption{font-size:15px;font-weight:600;color:#0B2545;margin-top:12px}
 @media(max-width:760px){.shots{justify-content:flex-start}}
+.lbl{display:block;font-weight:600;font-size:15px;margin:12px 0 6px;color:#0B2545}
+.inp{width:100%;font:inherit;font-size:17px;padding:13px 14px;border:1.5px solid #CDE1F7;border-radius:14px;color:#0B2545;background:#fff}
+.inp:focus{outline:3px solid #6FB6FF;outline-offset:1px;border-color:#1565D8}
+.err{color:#8A5A00;background:#FFF3D6;border-radius:10px;padding:9px 12px;font-size:15px;margin:12px 0 0}
+.card .go{margin-top:16px}
+.go:disabled{opacity:.6}
