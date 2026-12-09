@@ -100,12 +100,12 @@ body.center main{width:100%;max-width:440px;text-align:center}
 .foot{font-size:14px;color:#4A5F7A;margin-top:22px;text-align:center}
 @media(max-width:480px){.brand img.w{width:112px}.top nav a{margin-left:12px;font-size:14px;white-space:nowrap}.top{padding:14px 16px}}
 
-.stores{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;margin-top:8px;padding-top:12px}
-.pill-btn{position:relative;display:flex;align-items:center;gap:12px;width:220px;height:64px;padding:0 20px;border-radius:999px;
+.stores{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:8px}
+.pill-btn{position:relative;display:flex;align-items:center;gap:12px;width:264px;height:64px;padding:0 20px;border-radius:999px;
   background:#000;color:#fff;cursor:default;user-select:none;text-align:left}
 .pill-btn .tx{display:flex;flex-direction:column;line-height:1.1}
 .pill-btn small{font-size:11px;font-weight:500;color:#fff;opacity:.85}
 .pill-btn strong{font-size:21px;font-weight:700;letter-spacing:-.01em}
-.pill-btn .soon{position:absolute;top:-11px;right:10px;background:#2563EB;color:#fff;font-size:11px;font-weight:700;
-  letter-spacing:.02em;line-height:1;padding:6px 10px;border-radius:999px;box-shadow:0 0 0 2px #fff}
+.pill-btn .soon{position:absolute;top:8px;right:16px;background:#2563EB;color:#fff;font-size:10px;font-weight:700;
+  letter-spacing:.02em;line-height:1;padding:5px 9px;border-radius:999px}
 @media(max-width:560px){.stores{flex-direction:column;align-items:center}}
