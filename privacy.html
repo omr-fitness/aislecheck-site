@@ -17,7 +17,7 @@
 </header>
 <main class="doc">
   <h1>Privacy Policy</h1>
-  <p>Last updated: 8 December 2026</p>
+  <p>Last updated: 9 December 2026</p>
 
   <h2>Who we are</h2>
   <p>AisleCheck is run by N.E.O - North East Operator Ltd, a company registered in England and Wales (company number 17163527), Suite RA01, 195-197 Wood Street, London E17 3NU. We are the data controller for the AisleCheck app and this website.</p>
@@ -29,7 +29,7 @@
   <ul>
     <li><strong>Account details:</strong> your email address and a password. The password is stored in a protected form we cannot read.</li>
     <li><strong>Your avoid list:</strong> the allergens and ingredients you choose, a nickname for the list, who the list is for (you, your child or someone else), your settings and the shop you pick.</li>
-    <li><strong>Your safe list:</strong> products you save, with their name, barcode and ingredients.</li>
+    <li><strong>Your safe list:</strong> products you save, with their name, barcode and ingredients. To help other shoppers find swaps, the product name, barcode and ingredients of items on safe lists can be shown to other users at the same shop. This never includes your name, email, avoid list or anything else that links the product to you.</li>
     <li><strong>Your consent record:</strong> the date you accepted the disclaimer and agreed to us storing your avoid list.</li>
     <li><strong>Usage counts:</strong> the time of each barcode lookup and label photo on your account, so we can apply fair-use limits.</li>
     <li><strong>Barcode log:</strong> the barcode number, the result and the time. This log has no link to you or your account. We use it to find products we are missing.</li>
@@ -38,6 +38,7 @@
   <h2>Health information</h2>
   <p>An avoid list can show a food allergy, which is health information. We store it only with your consent, which the app asks for before you save a list. You can withdraw consent at any time by deleting your account in the app.</p>
   <p>The check itself runs on your phone. Your avoid list is never sent to the label reader or to any product database.</p>
+  <p>When a product is flagged and the app looks for swaps, it sends our swap finder the product name, the start of its ingredients, the shop you picked and only the ingredients that were flagged on that product (for example "Peanuts"). It does not send your full avoid list. The swap finder uses an AI service from Anthropic. Nothing it receives is stored.</p>
   <p>If the list is for a child, please use a nickname and not their full name.</p>
 
   <h2>Label photos</h2>
@@ -47,7 +48,7 @@
   <h2>Who helps us run the service</h2>
   <ul>
     <li><strong>Supabase:</strong> stores accounts and app data on servers in London.</li>
-    <li><strong>Anthropic:</strong> reads the text in label photos. It receives the photo only.</li>
+    <li><strong>Anthropic:</strong> reads the text in label photos, and suggests swap ideas. For photos it receives the photo only. For swaps it receives the product name, the shop and only the ingredients flagged on that product.</li>
     <li><strong>Open Food Facts:</strong> a public product database. It receives the barcode number only.</li>
     <li><strong>GitHub Pages:</strong> hosts this website and may log visitors' IP addresses for security.</li>
   </ul>
